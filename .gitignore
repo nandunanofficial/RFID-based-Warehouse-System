@@ -1,0 +1,83 @@
+# Arduino IDE files
+*.tmp
+*.bak
+*.c.o
+*.cpp.o
+*.elf
+*.hex
+*.map
+*.d
+*.ino.cpp
+*.ino.d
+*.ino.eep
+*.ino.elf
+*.ino.hex
+*.ino.map
+*.ino.lss
+*.ino.sym
+*.lst
+
+# ESP32 specific
+*.bin
+*.partitions.bin
+*.bootloader.bin
+build/
+sdkconfig
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Node modules (if using any build tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+*.temp
+
+# Excel files with sensitive data
+# Uncomment if logs contain sensitive information
+# warehouse_logs.xlsx
+
+# Firebase credentials (if any)
+firebase-credentials.json
+serviceAccountKey.json
+
+# Certificates
+*.pem
+*.key
+*.crt
+*.p12
+
+# Backup files
+*.backup
+*.bak
+*.old
